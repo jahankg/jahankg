@@ -1,6 +1,6 @@
 ## Jahan Khatibi Garrity
 
-I'm an freshman at Brown pursuing concentrations in Applied Mathematics - Economics and Computer Science.
+I'm an freshman at Brown University pursuing concentrations in Applied Mathematics - Economics and Computer Science.
 
 Most of my repos are private, but take a look at my work as the captain of [360H VRC](https://github.com/360H-Half-Circle) and owner of [HCU Vex](https://github.com/HCU-Vex)
 
